@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Duel — a card duel of starlight and embers</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="table" id="table"></div>
+<div class="help hidden" id="help">
+  <h2>How to play</h2>
+  <p>You are Astra, Star Mage. Nyx, the Ember Fox, holds the Star Court with 30 life. You have 30 life.</p>
+  <ul>
+    <li>Each turn you gain <b>3 mana</b> and draw <b>2 cards</b>.</li>
+    <li>Click a card (or press keys 1–7) to play it. Each card costs mana.</li>
+    <li><b>Star Strike</b> deals 4, and +2 while the foe is Burning.</li>
+    <li><b>Comet Fall</b> deals 8. <b>Moon Guard</b> gives 6 shield. <b>Dawn Mend</b> heals 7.</li>
+    <li><b>Spark Chain</b> deals 3 and draws a card. <b>Ember Curse</b> deals 2 and applies Burn 2.</li>
+    <li>Burn deals its damage at the start of the afflicted side's turn, then fades by 1.</li>
+    <li>Nyx announces its next move before it acts — guard, heal, or race it.</li>
+    <li>First side to 0 life loses. Space ends your turn; R starts a new game.</li>
+  </ul>
+  <button class="btn" id="help-close">Close</button>
+</div>
+<script type="module" src="src/main.js"></script>
+<script>
+  document.getElementById('help-close').addEventListener('click', function () {
+    document.getElementById('help').classList.add('hidden');
+  });
+</script>
+</body>
+</html>
